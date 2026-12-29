@@ -1,0 +1,5 @@
+,localization_error_mm,localization_error_mm,localization_error_mm,localization_error_mm,placement_error_mm,placement_error_mm,placement_error_mm,placement_error_mm
+,count,mean,std,median,count,mean,std,median
+method,,,,,,,,
+gemini,65,1.8509397132010335,0.8288637265854972,1.8770760166089353,65,16.622436911030785,15.076007834373915,13.60412453663037
+rule,30,1.8819115906259805,0.7224543221746237,1.9626246459638281,30,17.03646129496623,13.39406612007052,13.680135824266975

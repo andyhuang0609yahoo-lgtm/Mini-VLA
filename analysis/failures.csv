@@ -1,0 +1,5 @@
+failure_type,gemini,rule
+api_or_parser_error,8,0
+incorrect_plan,0,30
+none,48,29
+placement_failure,4,1

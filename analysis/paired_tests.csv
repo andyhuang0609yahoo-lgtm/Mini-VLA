@@ -1,0 +1,3 @@
+metric,both_success,rule_only,gemini_only,both_fail,p_value
+parsing_correct,25,5,27,3,0.00011307420209050179
+task_success,24,5,24,7,0.0005461126565933228

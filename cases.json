@@ -1,0 +1,857 @@
+[
+  {
+    "case_id": "L1_01",
+    "difficulty": 1,
+    "seed": 101,
+    "command": "Move the red block to the green zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "green"
+      }
+    ]
+  },
+  {
+    "case_id": "L1_02",
+    "difficulty": 1,
+    "seed": 102,
+    "command": "Move the green block to the blue zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L1_03",
+    "difficulty": 1,
+    "seed": 103,
+    "command": "Move the blue block to the red zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "red"
+      }
+    ]
+  },
+  {
+    "case_id": "L1_04",
+    "difficulty": 1,
+    "seed": 104,
+    "command": "Move the red block to the blue zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L1_05",
+    "difficulty": 1,
+    "seed": 105,
+    "command": "Move the green block to the red zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "red"
+      }
+    ]
+  },
+  {
+    "case_id": "L1_06",
+    "difficulty": 1,
+    "seed": 106,
+    "command": "Move the blue block to the green zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "green"
+      }
+    ]
+  },
+  {
+    "case_id": "L1_07",
+    "difficulty": 1,
+    "seed": 107,
+    "command": "Move the red block to the green zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "green"
+      }
+    ]
+  },
+  {
+    "case_id": "L1_08",
+    "difficulty": 1,
+    "seed": 108,
+    "command": "Move the green block to the blue zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L1_09",
+    "difficulty": 1,
+    "seed": 109,
+    "command": "Move the blue block to the red zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "red"
+      }
+    ]
+  },
+  {
+    "case_id": "L1_10",
+    "difficulty": 1,
+    "seed": 110,
+    "command": "Move the red block to the blue zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L1_11",
+    "difficulty": 1,
+    "seed": 111,
+    "command": "Move the green block to the red zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "red"
+      }
+    ]
+  },
+  {
+    "case_id": "L1_12",
+    "difficulty": 1,
+    "seed": 112,
+    "command": "Move the blue block to the green zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "green"
+      }
+    ]
+  },
+  {
+    "case_id": "L1_13",
+    "difficulty": 1,
+    "seed": 113,
+    "command": "Move the red block to the green zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "green"
+      }
+    ]
+  },
+  {
+    "case_id": "L1_14",
+    "difficulty": 1,
+    "seed": 114,
+    "command": "Move the green block to the blue zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L1_15",
+    "difficulty": 1,
+    "seed": 115,
+    "command": "Move the blue block to the red zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "red"
+      }
+    ]
+  },
+  {
+    "case_id": "L1_16",
+    "difficulty": 1,
+    "seed": 116,
+    "command": "Move the red block to the blue zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L1_17",
+    "difficulty": 1,
+    "seed": 117,
+    "command": "Move the green block to the red zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "red"
+      }
+    ]
+  },
+  {
+    "case_id": "L1_18",
+    "difficulty": 1,
+    "seed": 118,
+    "command": "Move the blue block to the green zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "green"
+      }
+    ]
+  },
+  {
+    "case_id": "L1_19",
+    "difficulty": 1,
+    "seed": 119,
+    "command": "Move the red block to the green zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "green"
+      }
+    ]
+  },
+  {
+    "case_id": "L1_20",
+    "difficulty": 1,
+    "seed": 120,
+    "command": "Move the green block to the blue zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_01",
+    "difficulty": 2,
+    "seed": 101,
+    "command": "Could you put the red cube onto the green square?",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "green"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_02",
+    "difficulty": 2,
+    "seed": 102,
+    "command": "請把綠色方塊移到藍色區域。",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_03",
+    "difficulty": 2,
+    "seed": 103,
+    "command": "The red zone should receive the blue block.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "red"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_04",
+    "difficulty": 2,
+    "seed": 104,
+    "command": "Place the red cube on the blue area, please.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_05",
+    "difficulty": 2,
+    "seed": 105,
+    "command": "Could you put the green cube onto the red square?",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "red"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_06",
+    "difficulty": 2,
+    "seed": 106,
+    "command": "請把藍色方塊移到綠色區域。",
+    "expected": [
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "green"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_07",
+    "difficulty": 2,
+    "seed": 107,
+    "command": "The green zone should receive the red block.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "green"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_08",
+    "difficulty": 2,
+    "seed": 108,
+    "command": "Place the green cube on the blue area, please.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_09",
+    "difficulty": 2,
+    "seed": 109,
+    "command": "Could you put the blue cube onto the red square?",
+    "expected": [
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "red"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_10",
+    "difficulty": 2,
+    "seed": 110,
+    "command": "請把紅色方塊移到藍色區域。",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_11",
+    "difficulty": 2,
+    "seed": 111,
+    "command": "The red zone should receive the green block.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "red"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_12",
+    "difficulty": 2,
+    "seed": 112,
+    "command": "Place the blue cube on the green area, please.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "green"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_13",
+    "difficulty": 2,
+    "seed": 113,
+    "command": "Could you put the red cube onto the green square?",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "green"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_14",
+    "difficulty": 2,
+    "seed": 114,
+    "command": "請把綠色方塊移到藍色區域。",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_15",
+    "difficulty": 2,
+    "seed": 115,
+    "command": "The red zone should receive the blue block.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "red"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_16",
+    "difficulty": 2,
+    "seed": 116,
+    "command": "Place the red cube on the blue area, please.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_17",
+    "difficulty": 2,
+    "seed": 117,
+    "command": "Could you put the green cube onto the red square?",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "red"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_18",
+    "difficulty": 2,
+    "seed": 118,
+    "command": "請把藍色方塊移到綠色區域。",
+    "expected": [
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "green"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_19",
+    "difficulty": 2,
+    "seed": 119,
+    "command": "The green zone should receive the red block.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "green"
+      }
+    ]
+  },
+  {
+    "case_id": "L2_20",
+    "difficulty": 2,
+    "seed": 120,
+    "command": "Place the green cube on the blue area, please.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_01",
+    "difficulty": 3,
+    "seed": 101,
+    "command": "First move the red block to the green zone, then move the blue block to the red zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "green"
+      },
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "red"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_02",
+    "difficulty": 3,
+    "seed": 102,
+    "command": "Move the green block to the blue zone, then return that same block to its original position.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "blue"
+      },
+      {
+        "action": "restore",
+        "object": "green",
+        "destination": "original"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_03",
+    "difficulty": 3,
+    "seed": 103,
+    "command": "先將藍色方塊移到紅色區域，再將綠色方塊移到藍色區域。",
+    "expected": [
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "red"
+      },
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_04",
+    "difficulty": 3,
+    "seed": 104,
+    "command": "Move the red block to the blue zone, but do not move the green block.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_05",
+    "difficulty": 3,
+    "seed": 105,
+    "command": "First move the green block to the red zone, then move the blue block to the green zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "red"
+      },
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "green"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_06",
+    "difficulty": 3,
+    "seed": 106,
+    "command": "Move the blue block to the green zone, then return that same block to its original position.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "green"
+      },
+      {
+        "action": "restore",
+        "object": "blue",
+        "destination": "original"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_07",
+    "difficulty": 3,
+    "seed": 107,
+    "command": "先將紅色方塊移到綠色區域，再將藍色方塊移到紅色區域。",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "green"
+      },
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "red"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_08",
+    "difficulty": 3,
+    "seed": 108,
+    "command": "Move the green block to the blue zone, but do not move the red block.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_09",
+    "difficulty": 3,
+    "seed": 109,
+    "command": "First move the blue block to the red zone, then move the green block to the blue zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "red"
+      },
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_10",
+    "difficulty": 3,
+    "seed": 110,
+    "command": "Move the red block to the blue zone, then return that same block to its original position.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "blue"
+      },
+      {
+        "action": "restore",
+        "object": "red",
+        "destination": "original"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_11",
+    "difficulty": 3,
+    "seed": 111,
+    "command": "先將綠色方塊移到紅色區域，再將藍色方塊移到綠色區域。",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "red"
+      },
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "green"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_12",
+    "difficulty": 3,
+    "seed": 112,
+    "command": "Move the blue block to the green zone, but do not move the red block.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "green"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_13",
+    "difficulty": 3,
+    "seed": 113,
+    "command": "First move the red block to the green zone, then move the blue block to the red zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "green"
+      },
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "red"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_14",
+    "difficulty": 3,
+    "seed": 114,
+    "command": "Move the green block to the blue zone, then return that same block to its original position.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "blue"
+      },
+      {
+        "action": "restore",
+        "object": "green",
+        "destination": "original"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_15",
+    "difficulty": 3,
+    "seed": 115,
+    "command": "先將藍色方塊移到紅色區域，再將綠色方塊移到藍色區域。",
+    "expected": [
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "red"
+      },
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_16",
+    "difficulty": 3,
+    "seed": 116,
+    "command": "Move the red block to the blue zone, but do not move the green block.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "blue"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_17",
+    "difficulty": 3,
+    "seed": 117,
+    "command": "First move the green block to the red zone, then move the blue block to the green zone.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "red"
+      },
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "green"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_18",
+    "difficulty": 3,
+    "seed": 118,
+    "command": "Move the blue block to the green zone, then return that same block to its original position.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "green"
+      },
+      {
+        "action": "restore",
+        "object": "blue",
+        "destination": "original"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_19",
+    "difficulty": 3,
+    "seed": 119,
+    "command": "先將紅色方塊移到綠色區域，再將藍色方塊移到紅色區域。",
+    "expected": [
+      {
+        "action": "move",
+        "object": "red",
+        "destination": "green"
+      },
+      {
+        "action": "move",
+        "object": "blue",
+        "destination": "red"
+      }
+    ]
+  },
+  {
+    "case_id": "L3_20",
+    "difficulty": 3,
+    "seed": 120,
+    "command": "Move the green block to the blue zone, but do not move the red block.",
+    "expected": [
+      {
+        "action": "move",
+        "object": "green",
+        "destination": "blue"
+      }
+    ]
+  }
+]

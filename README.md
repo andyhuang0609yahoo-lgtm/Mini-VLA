@@ -55,6 +55,18 @@ Both methods share the same perception and motion control modules.
 | Mean Localization Error | 1.882 mm | 1.851 mm |
 | Mean Placement Error | 17.036 mm | 16.622 mm |
 
+### Command Parsing Accuracy
+
+![Parsing Accuracy](analysis/01_parsing_accuracy.png)
+
+### Task Success Rate
+
+![Task Success](analysis/02_task_success.png)
+
+### Parsing Latency
+
+![Parsing Latency](analysis/03_latency.png)
+
 Gemini demonstrated greater flexibility in processing complex
 natural language commands, while rule-based parsing provided
 significantly lower latency.

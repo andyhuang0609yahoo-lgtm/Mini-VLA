@@ -106,7 +106,7 @@ python run_benchmark.py --mode full
 ### Data analysis
 
 ```bash
-python analyze_results.py "benchmark_results/full_20261228_192846"
+python analyze_results.py 
 ```
 
 ## Limitations
